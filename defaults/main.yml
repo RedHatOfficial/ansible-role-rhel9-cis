@@ -66,7 +66,6 @@ var_auditd_admin_space_left_action: single|halt
 var_auditd_max_log_file: '6'
 var_auditd_max_log_file_action: keep_logs
 var_auditd_space_left_action: email|exec|single|halt
-DISA_STIG_RHEL_09_171011: true
 DISA_STIG_RHEL_09_211030: true
 DISA_STIG_RHEL_09_211040: true
 DISA_STIG_RHEL_09_212025: true
@@ -80,7 +79,6 @@ DISA_STIG_RHEL_09_213085: true
 DISA_STIG_RHEL_09_213090: true
 DISA_STIG_RHEL_09_214010: true
 DISA_STIG_RHEL_09_214015: true
-DISA_STIG_RHEL_09_214025: true
 DISA_STIG_RHEL_09_215015: true
 DISA_STIG_RHEL_09_215040: true
 DISA_STIG_RHEL_09_215060: true
@@ -175,6 +173,7 @@ DISA_STIG_RHEL_09_255125: true
 DISA_STIG_RHEL_09_255135: true
 DISA_STIG_RHEL_09_255145: true
 DISA_STIG_RHEL_09_271010: true
+DISA_STIG_RHEL_09_271011: true
 DISA_STIG_RHEL_09_271015: true
 DISA_STIG_RHEL_09_271020: true
 DISA_STIG_RHEL_09_271025: true
@@ -444,6 +443,7 @@ file_ownership_audit_binaries: true
 file_ownership_audit_configuration: true
 file_ownership_sshd_private_key: true
 file_ownership_sshd_pub_key: true
+file_ownership_var_log_audit_stig: true
 file_permission_user_init_files: true
 file_permissions_at_allow: true
 file_permissions_audit_binaries: true
